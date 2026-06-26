@@ -1,0 +1,1 @@
+function exibirMensagemDeBoasVindas(a){console.log("Olá, "+a+"! Teste do Gulp!")}exibirMensagemDeBoasVindas("Aluno da EBAC");
